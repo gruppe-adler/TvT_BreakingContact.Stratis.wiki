@@ -23,7 +23,7 @@ Sovjets vs. Mudschaheddin, desert camo only
 ### Vehicles
 Sovjets: BRDM UM2, BTR-70, BMP-1, T-72, Mi-8 armed, Mi-24 (guns)
 
-Mudschaheddin: Motorbikes, and civilian cars of all sorts, UAZ Dshkm, UAZ SPG-9, IEDs, buyable Hideouts with Stinger
+Mudschaheddin: Motorbikes, civilian cars of all sorts, UAZ Dshkm, UAZ SPG-9, IEDs, buyable Hideouts with Stinger
 
 ### Objectives
 Sovjets: Destroy Mudschaheddin Leader (carrying the radio signal)
