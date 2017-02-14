@@ -1,7 +1,7 @@
 Welcome to the BreakingContact wiki!
 
 This should give you a quick overview about Breaking Contacts two Game Modes:
-
+***
 #Breaking Contact: Classic
 ### Sides
 Russians vs. US in two Camos, depending on island
@@ -16,6 +16,7 @@ US: Destroy Radio Truck or all Opfor
 
 Russians: Send your position for a total of <param> minutes or destroy all Blufor
 
+Optional Civilian Traffic (RDS_Civ)
 ***
 
 #Breaking Contact: Afghan War (wip)
@@ -32,4 +33,8 @@ Sovjets: Destroy Mudschaheddin Leader (carrying the radio signal)
 
 Mudschaheddin: Send for a total of <param> minutes, but only gain points for every 5?mins without signal loss
 
-Specials: 1 respawn for the other side for every civilian killed (should prevent killing all civs on sovjet side)
+Mandatory Civilian System (RDS_Civ): 
+* 1 respawn for the other side for every civilian killed (should prevent killing all civs on sovjet side)
+* Civilian Traffic
+* Civilian pedestrians with fleeing behaviour
+* Possibility to stop civilian cars with a chance of 1/3 for every second you point your weapon on them
