@@ -16,6 +16,8 @@ US: Destroy Radio Truck or all Opfor
 
 Russians: Send your position for a total of <param> minutes or destroy all Blufor
 
+***
+
 #Breaking Contact: Afghan War (wip)
 ### Sides
 Sovjets vs. Mudschaheddin, desert camo only
