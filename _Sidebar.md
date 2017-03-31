@@ -6,6 +6,9 @@ Breaking Contact
 * [[Home]]
 
 ### [[Classic]]
+* [[Objectives|Objectives-Classic]]
+* [[Buyables|Buyables-Classic]]
 
-
-### [[Afghan-Wars]]
+### [[Afghan Wars|Afghan-Wars]]
+* [[Objectives|Objectives-Afghan]]
+* [[Buyables|Buyables-Afghan]]
