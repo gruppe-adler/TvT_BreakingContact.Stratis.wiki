@@ -1,40 +1,23 @@
-Welcome to the BreakingContact wiki!
+Welcome to the BreakingContact wiki! There are two game modes, that follow the same basic concept, but have a few essential differences. Check the sidebar for all relevant information.
 
-This should give you a quick overview about Breaking Contacts two Game Modes:
-***
-#Breaking Contact: Classic
-### Sides
-Russians vs. US in two Camos, depending on island
+## Breaking Contact: Classic
+The classic Breaking Contact game mode. Russian forces try to transmit a message with a [[Radio Truck|Radio-Truck]]. American forces try to stop them. There is no respawn.
 
-### Vehicles
-US: MRZR, HMMWV M2, HEMTT Ammo, MRAP M2, MH-6, CH-53, Recon Pack
+There is a German explanation video here (English subtitles):  
+[![](http://i.imgur.com/hkI1MUz.png)](https://youtu.be/ooL_3Q5VqjU)
 
-Russians: GAZ-66 R142, KAMAZ with AA turret, UAZ Dshkm, BTR-70, BMP-1 (without HE), T-72
 
-### Objectives
-US: Destroy Radio Truck or all Opfor
+## Breaking Contact: Afghan War (WIP)
+In this game mode the Russians try to stop Mudschaheddin forces from transmitting a radio message. The Mudschaheddin are less militarized and more of an insurgent type force. There is a respawn system.
 
-Russians: Send your position for a total of <param> minutes or destroy all Blufor
+## Dependencies
+These addons are required to run the mission:
 
-Optional Civilian Traffic (RDS_Civ)
-***
+* [CBA](https://github.com/CBATeam/CBA_A3/releases)
+* [ACE](https://github.com/acemod/ACE3/releases) - (unlocked uniforms from the optionals folder recommended)
+* [RHS: AFRF](http://www.rhsmods.org/mod/1)
+* [RHS: USAF](http://www.rhsmods.org/mod/2)
 
-#Breaking Contact: Afghan War (wip)
-### Sides
-Sovjets vs. Mudschaheddin, desert camo only
+RDS Civ is optional for Classic, but mandatory for Afghan War:
 
-### Vehicles
-Sovjets: BRDM UM2, BTR-70, BMP-1, T-72, Mi-8 armed, Mi-24 (guns)
-
-Mudschaheddin: Motorbikes, civilian cars of all sorts, UAZ Dshkm, UAZ SPG-9, IEDs, buyable Hideouts with Stinger
-
-### Objectives
-Sovjets: Destroy Mudschaheddin Leader (carrying the radio signal)
-
-Mudschaheddin: Send for a total of <param> minutes, but only gain points for every 5?mins without signal loss
-
-Mandatory Civilian System (RDS_Civ):
-* 1 respawn for the other side for every civilian killed (should prevent killing all civs on sovjet side)
-* Civilian Traffic
-* Civilian pedestrians with fleeing behaviour
-* Possibility to stop civilian cars with a chance of 1/3 for every second you point your weapon on them
+* [RDS Civ](http://www.armaholic.com/page.php?id=26188)
