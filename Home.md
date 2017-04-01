@@ -14,7 +14,7 @@ In this game mode the Russians try to stop Mudschaheddin forces from transmittin
 These addons are required to run the mission:
 
 * [CBA](https://github.com/CBATeam/CBA_A3/releases)
-* [ACE](https://github.com/acemod/ACE3/releases) - (unlocked uniforms from the optionals folder recommended)
+* [ACE](https://github.com/acemod/ACE3/releases)
 * [RHS: AFRF](http://www.rhsmods.org/mod/1)
 * [RHS: USAF](http://www.rhsmods.org/mod/2)
 
