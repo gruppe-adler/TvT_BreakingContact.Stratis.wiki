@@ -11,14 +11,14 @@ Inventory:
 ## HMMWV M2
 Price: **1000**  
 Stock: **8**  
-Special: none
+Special: none  
 Inventory:
 * GPS, 1
 
 ## MRAP M1232
 Price: **1300**  
 Stock: **6**  
-Special: none
+Special: none  
 Inventory:  
 * GPS, 1
 
@@ -51,7 +51,7 @@ Inventory:
 ## MH6M MELB
 Price: **2500**  
 Stock: **3**  
-Special: equipped with fast roping system
+Special: equipped with fast roping system  
 Inventory:
 * NVG Wide, 2
 * GPS, 1

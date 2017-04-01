@@ -84,3 +84,4 @@ Price: **1000**
 Stock: **1**  
 Special: replaces the Radio Truck's transmission ability, see [[Radio Relay|Radio-Relay]] for more information  
 Inventory:  
+* none
