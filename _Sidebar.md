@@ -7,8 +7,10 @@ Breaking Contact
 
 ### [[Classic]]
 * [[Objectives|Objectives-Classic]]
-* [[Buyables|Buyables-Classic]]
+* [[Buyables BLUFOR|Buyables-BLUFOR-Classic]]
+* [[Buyables OPFOR|Buyables-OPFOR-Classic]]
 
 ### [[Afghan Wars|Afghan-Wars]]
 * [[Objectives|Objectives-Afghan]]
-* [[Buyables|Buyables-Afghan]]
+* [[Buyables BLUFOR|Buyables-BLUFOR-Afghan]]
+* [[Buyables OPFOR|Buyables-OPFOR-Afghan]]
