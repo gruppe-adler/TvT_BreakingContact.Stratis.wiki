@@ -33,7 +33,7 @@ Sovjets: Destroy Mudschaheddin Leader (carrying the radio signal)
 
 Mudschaheddin: Send for a total of <param> minutes, but only gain points for every 5?mins without signal loss
 
-Mandatory Civilian System (RDS_Civ): 
+Mandatory Civilian System (RDS_Civ):
 * 1 respawn for the other side for every civilian killed (should prevent killing all civs on sovjet side)
 * Civilian Traffic
 * Civilian pedestrians with fleeing behaviour
