@@ -57,7 +57,7 @@ Inventory:
 * GPS, 1
 
 ## UH60M
-Price: **4000**  
+Price: **4500**  
 Stock: **1**  
 Special: equipped with fast roping system  
 Inventory:
