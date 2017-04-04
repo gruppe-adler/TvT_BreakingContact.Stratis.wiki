@@ -59,25 +59,27 @@ Inventory:
 
 ## BTR-70
 Price: **1500**  
-Stock: **3**  
+Stock: **2**  
 Special: none  
 Inventory:  
 * GPS, 1
 * Tsh 4 Helmet, 3
 
 ## BMP-1
-Price: **2000**  
-Stock: **2**  
-Special: no HE ammunition  
-Inventory:  
-* GPS, 1
-
-## T72
-Price: **3500**  
+Price: **3000**  
 Stock: **1**  
 Special: no HE ammunition  
 Inventory:  
 * GPS, 1
+* Tsh 4 Helmet, 3
+
+## T72
+Price: **4000**  
+Stock: **1**  
+Special: no HE ammunition  
+Inventory:  
+* GPS, 1
+* Tsh 4 Helmet, 3
 
 ## Radio Relay
 Price: **1000**  
