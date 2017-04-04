@@ -10,21 +10,21 @@ Inventory:
 
 ## HMMWV M2
 Price: **1000**  
-Stock: **8**  
+Stock: **4**  
 Special: none  
 Inventory:
 * GPS, 1
 
-## MRAP M1232
+## M113 M2
 Price: **1300**  
-Stock: **6**  
+Stock: **2**  
 Special: none  
 Inventory:  
 * GPS, 1
 
-## HEMTT M2 Ammo
+## HMMWV Ammo
 Price: **1500**  
-Stock: **4**  
+Stock: **1**  
 Special: comes with four assault boats that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
 * GPS, 1
@@ -56,7 +56,7 @@ Inventory:
 * NVG Wide, 2
 * GPS, 1
 
-## CH53
+## UH60M
 Price: **4000**  
 Stock: **1**  
 Special: equipped with fast roping system  
