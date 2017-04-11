@@ -12,7 +12,7 @@ Special: none
 Inventory:  
 * GPS, 1
 
-## GAR-66 Ammo
+## GAZ-66 Ammo
 Price: **1000**  
 Stock: **1**  
 Special: comes with [grad-fortifications](https://github.com/gruppe-adler/grad-fortifications) (ACE-interaction)  
