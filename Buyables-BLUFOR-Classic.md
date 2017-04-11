@@ -27,7 +27,6 @@ Price: **1500**
 Stock: **1**  
 Special: comes with four assault boats that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
-* GPS, 1
 * Smoke Grenade, 20
 * Smoke Grenade Red, 20
 * 30 Rnd 5.56 Tracer, 30
