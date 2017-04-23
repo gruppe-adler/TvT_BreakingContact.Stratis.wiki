@@ -1,9 +1,8 @@
 ## MPAD
 Price: **500**  
 Stock: **2**  
-Special: Igla launcher static (draggable/carryable/transportable)
-Inventory:  
-* GPS, 1
+Special: Igla launcher static 
+(draggable/carryable/transportable)
 
 ## TIGR-M
 Price: **500**  
