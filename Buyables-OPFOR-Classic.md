@@ -38,6 +38,7 @@ Inventory:
 * Bandage, 100
 * Bllog 250ml, 20
 * GPS, 5
+* 1 Dshkm 
 
 Fortifications:  
 * Sandbag Long, 10
