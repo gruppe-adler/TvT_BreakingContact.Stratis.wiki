@@ -1,7 +1,7 @@
-## Kamaz 5350 MPAD
+## MPAD
 Price: **500**  
 Stock: **2**  
-Special: has an Igla launcher on the bed (mount with mouse wheel interaction)  
+Special: Igla launcher static (draggable/carryable/transportable)
 Inventory:  
 * GPS, 1
 
