@@ -1,12 +1,19 @@
 ## MRZR4
-Price: **400**  
-Stock: **10**  
+Price: **200**  
+Stock: **4**  
 Special: comes with one assault boat that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
 * GPS, 1
-* Wetsuit, 6
-* Rebreather, 6
-* Diving Goggles, 6
+* Wetsuit, 4
+* Rebreather, 4
+* Diving Goggles, 4
+
+## HMMWV Transport
+Price: **250**  
+Stock: **8**  
+Special: none  
+Inventory:
+* GPS, 1
 
 ## HMMWV M2
 Price: **1000**  
@@ -15,8 +22,15 @@ Special: none
 Inventory:
 * GPS, 1
 
-## M113 M2
+## M113 M240
 Price: **1300**  
+Stock: **2**  
+Special: none  
+Inventory:  
+* GPS, 1
+
+## M113 M2
+Price: **1400**  
 Stock: **2**  
 Special: none  
 Inventory:  
@@ -46,28 +60,21 @@ Inventory:
 * Bandage, 100
 * Blood 205ml, 20
 * GPS, 5
+* HuntIR Monitor, 2
+* HuntIR Thermal Round, 4
 
 ## MH6M MELB
 Price: **2500**  
-Stock: **3**  
-Special: equipped with fast roping system  
-Inventory:
-* NVG Wide, 2
-* GPS, 1
-
-## UH60M
-Price: **4500**  
 Stock: **1**  
-Special: equipped with fast roping system  
+Special: equipped with fast roping system, NO thermal
 Inventory:
 * NVG Wide, 2
-* Parachute, 30
 * GPS, 1
 
-## Recon Box
-Price: **800**  
-Stock: **2**  
-Special: container, can be loaded into vehicles  
+## UH60M MEV reskinned
+Price: **3500**  
+Stock: **1**  
+Special: equipped with fast roping system, NO guns!
 Inventory:
-* HuntIR Monitor, 2
-* HuntIR Thermal Round, 4
+* NVG Wide, 2
+* GPS, 1
