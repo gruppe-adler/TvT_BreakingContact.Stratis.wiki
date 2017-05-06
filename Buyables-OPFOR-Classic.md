@@ -1,12 +1,18 @@
-## MPAD
-Price: **500**  
-Stock: **2**  
-Special: Igla launcher static 
-(draggable/carryable/transportable)
+## Ural Transport
+Price: **200**  
+Stock: **4**  
+Special: none
 
-## TIGR-M
+## BRDM PKT
+Price: **300**  
+Stock: **4**  
+Special: none  
+Inventory:  
+* GPS, 1
+
+## TIGR-M unarmed
 Price: **500**  
-Stock: **8**  
+Stock: **4**  
 Special: none  
 Inventory:  
 * GPS, 1
@@ -38,8 +44,9 @@ Inventory:
 * Bllog 250ml, 20
 * GPS, 5
 * 1 Dshkm 
+* 100 ACE Sandbags
 
-Fortifications:  
+Fortifications (ACE Interact):  
 * Sandbag Long, 10
 * Sandbag End, 10
 * Razorwire, 5
@@ -51,14 +58,14 @@ Fortifications:
 * Flag Flagpole, 4
 
 ## UAZ DshKm
-Price: **1100**  
-Stock: **4**  
+Price: **1000**  
+Stock: **2**  
 Special: none  
 Inventory:  
 * GPS, 1
 
 ## BTR-70
-Price: **1500**  
+Price: **1300**  
 Stock: **2**  
 Special: none  
 Inventory:  
@@ -66,7 +73,7 @@ Inventory:
 * Tsh 4 Helmet, 3
 
 ## BMP-1
-Price: **3000**  
+Price: **2000**  
 Stock: **1**  
 Special: no HE ammunition  
 Inventory:  
@@ -74,7 +81,7 @@ Inventory:
 * Tsh 4 Helmet, 3
 
 ## T72
-Price: **4000**  
+Price: **3500**  
 Stock: **1**  
 Special: no HE ammunition  
 Inventory:  
