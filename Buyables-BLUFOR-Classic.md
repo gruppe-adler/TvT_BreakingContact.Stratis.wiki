@@ -66,7 +66,7 @@ Inventory:
 ## MH6M MELB
 Price: **2500**  
 Stock: **1**  
-Special: equipped with fast roping system, NO thermal
+Special: equipped with fast roping system, NO thermal  
 Inventory:
 * NVG Wide, 2
 * GPS, 1
@@ -74,7 +74,7 @@ Inventory:
 ## UH60M MEV reskinned
 Price: **3500**  
 Stock: **1**  
-Special: equipped with fast roping system, NO guns!
+Special: equipped with fast roping system, NO guns!  
 Inventory:
 * NVG Wide, 2
 * GPS, 1
