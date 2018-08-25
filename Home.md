@@ -7,17 +7,14 @@ There is a German explanation video here (English subtitles):
 [![](http://i.imgur.com/hkI1MUz.png)](https://youtu.be/ooL_3Q5VqjU)
 
 
-# Breaking Contact: Afghan War (WIP)
-In this game mode the Russians try to stop Mudschaheddin forces from transmitting a radio message. The Mudschaheddin are less militarized and more of an insurgent type force. There is a respawn system.
 
 # Dependencies
 These addons are required to run the mission:
 
 * [CBA](https://github.com/CBATeam/CBA_A3/releases)
 * [ACE](https://github.com/acemod/ACE3/releases)
-* [RHS: AFRF](http://www.rhsmods.org/mod/1)
-* [RHS: USAF](http://www.rhsmods.org/mod/2)
+* [RHS: Escalation](http://www.rhsmods.org/)
 
-RDS Civ is optional for Classic, but mandatory for Afghan War:
+RDS Civ is optional:
 
 * [RDS Civ](http://www.armaholic.com/page.php?id=26188)
