@@ -12,6 +12,8 @@ There is a German explanation video here (English subtitles):
 These addons are required to run the mission:
 
 * [CBA](https://github.com/CBATeam/CBA_A3/releases)
+* TFAR
+* ACEX
 * [ACE](https://github.com/acemod/ACE3/releases)
 * [RHS: Escalation](http://www.rhsmods.org/)
 
