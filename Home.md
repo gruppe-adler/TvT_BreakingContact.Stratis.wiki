@@ -5,6 +5,7 @@ The classic Breaking Contact game mode. Russian forces try to transmit a message
 
 There is a German explanation video here (English subtitles):  
 [![](http://i.imgur.com/hkI1MUz.png)](https://youtu.be/ooL_3Q5VqjU)
+***
 **Note** You are not allowed to destroy the radio truck anymore. You have to disable it with ACE Interact.
 
 
