@@ -4,7 +4,6 @@ Breaking Contact
 ===============
 
 * [[Home]]
-* [[Missionparameters]]
 
 ### Classic
 * [[Objectives|Objectives-Classic]]
@@ -12,8 +11,3 @@ Breaking Contact
 * [[Buyables OPFOR|Buyables-OPFOR-Classic]]
 * [[Radio Truck|Radio-Truck]]
 * [[Radio Relay|Radio-Relay]]
-
-### Afghan Wars
-* [[Objectives|Objectives-Afghan]]
-* [[Buyables BLUFOR|Buyables-BLUFOR-Afghan]]
-* [[Buyables OPFOR|Buyables-OPFOR-Afghan]]
