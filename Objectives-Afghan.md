@@ -1,3 +1,0 @@
-## BLUFOR
-
-## OPFOR
