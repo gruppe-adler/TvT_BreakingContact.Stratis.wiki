@@ -4,8 +4,6 @@ Breaking Contact
 ===============
 
 * [[Home]]
-
-### Classic
 * [[Objectives|Objectives]]
 * [[Buyables BLUFOR|Buyables-BLUFOR]]
 * [[Buyables OPFOR|Buyables-OPFOR]]
