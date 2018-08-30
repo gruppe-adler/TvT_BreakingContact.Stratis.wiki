@@ -5,7 +5,7 @@ Russian forces try to transmit a message with a Radio Truck. American forces try
 
 **Note** You are not allowed to destroy the radio truck anymore. You have to disable it with ACE Interact.
 
-There is a German explanation video here (English subtitles):  
+There is an older German explanation video here (English subtitles), where destruction was still allowed:  
 [![](http://i.imgur.com/hkI1MUz.png)](https://youtu.be/ooL_3Q5VqjU)
 ***
 
