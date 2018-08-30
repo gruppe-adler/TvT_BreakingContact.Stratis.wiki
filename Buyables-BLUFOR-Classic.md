@@ -1,5 +1,6 @@
+![](https://imgur.com/a/kAYZOeN)
+
 ## MRZR4
-Price: **200**  
 Stock: **4**  
 Special: comes with one assault boat that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
@@ -9,14 +10,12 @@ Inventory:
 * Diving Goggles, 4
 
 ## HMMWV Transport
-Price: **250**  
 Stock: **8**  
 Special: none  
 Inventory:
 * GPS, 1
 
 ## HMMWV M2
-Price: **1000**  
 Stock: **4**  
 Special: none  
 Inventory:
@@ -30,14 +29,12 @@ Inventory:
 * GPS, 1
 
 ## M113 M2
-Price: **1400**  
 Stock: **2**  
 Special: none  
 Inventory:  
 * GPS, 1
 
 ## HMMWV Ammo
-Price: **1500**  
 Stock: **1**  
 Special: comes with four assault boats that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
@@ -64,7 +61,6 @@ Inventory:
 * HuntIR Thermal Round, 4
 
 ## MH6M MELB
-Price: **2500**  
 Stock: **1**  
 Special: equipped with fast roping system, NO thermal  
 Inventory:
@@ -72,7 +68,6 @@ Inventory:
 * GPS, 1
 
 ## UH60M MEV reskinned
-Price: **3500**  
 Stock: **1**  
 Special: equipped with fast roping system, NO guns!  
 Inventory:
