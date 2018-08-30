@@ -1,5 +1,8 @@
 ![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_blufor.jpg)
-
+***
+Money count is issues once at the beginning of the mission.
+Money is 500 (default param) + (50cr * player count)
+***
 ## MRZR4
 Special: comes with one assault boat that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
