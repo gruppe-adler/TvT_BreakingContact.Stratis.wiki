@@ -1,4 +1,4 @@
-![](https://imgur.com/a/kAYZOeN)
+![](https://imgur.com/YvPgyOY)
 
 ## MRZR4
 Stock: **4**  
