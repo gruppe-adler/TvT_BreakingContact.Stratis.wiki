@@ -1,12 +1,10 @@
-Welcome to the BreakingContact wiki! There are two game modes, that follow the same basic concept, but have a few essential differences. Check the sidebar for all relevant information.
-
-# Breaking Contact: Classic
-The classic Breaking Contact game mode. Russian forces try to transmit a message with a [[Radio Truck|Radio-Truck]]. American forces try to stop them. There is no respawn.
+# Breaking Contact Rules
+Russian forces try to transmit a message with a [[Radio Truck|Radio-Truck]]. American forces try to stop them. There is no respawn but a spectator cam for everyone to join after their death.
+**Note** You are not allowed to destroy the radio truck anymore. You have to disable it with ACE Interact.
 
 There is a German explanation video here (English subtitles):  
 [![](http://i.imgur.com/hkI1MUz.png)](https://youtu.be/ooL_3Q5VqjU)
 ***
-**Note** You are not allowed to destroy the radio truck anymore. You have to disable it with ACE Interact.
 
 
 
