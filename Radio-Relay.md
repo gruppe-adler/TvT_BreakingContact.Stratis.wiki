@@ -10,5 +10,5 @@ The penalty of distance is as follows:
 * 50m - 500m distance to truck: linear penalty from 100% to 50%
 * above 500m distance to truck: like without truck (50%)
 
-Interaction with the radio relay is done via mouse wheel.
+Attaching/Detaching is via interaction on the radio truck. Opening the terminal to start transmission is via mouse wheel.
 
