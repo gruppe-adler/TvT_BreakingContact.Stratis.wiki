@@ -1,3 +1,5 @@
+![](https://imgur.com/bKW84W9)
+
 The radio relay is a small device attached to the back of the radio truck, which allows for
 
 * Sending the signal while driving (with 50% signal strength)
