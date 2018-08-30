@@ -6,8 +6,8 @@ Breaking Contact
 * [[Home]]
 
 ### Classic
-* [[Objectives|Objectives-Classic]]
-* [[Buyables BLUFOR|Buyables-BLUFOR-Classic]]
-* [[Buyables OPFOR|Buyables-OPFOR-Classic]]
+* [[Objectives|Objectives]]
+* [[Buyables BLUFOR|Buyables-BLUFOR]]
+* [[Buyables OPFOR|Buyables-OPFOR]]
 * [[Radio Truck|Radio-Truck]]
 * [[Radio Relay|Radio-Relay]]
