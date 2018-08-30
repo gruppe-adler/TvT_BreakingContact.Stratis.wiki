@@ -1,4 +1,4 @@
-![](https://imgur.com/bKW84W9)
+![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_terminal.jpg)
 
 The radio relay is a small device attached to the back of the radio truck, which allows for
 
