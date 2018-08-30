@@ -1,5 +1,5 @@
 # Breaking Contact Rules
-Russian forces try to transmit a message with a [[Radio Truck|Radio-Truck]]. American forces try to stop them. There is no respawn but a spectator cam for everyone to join after their death.
+Russian forces try to transmit a message with a Radio Truck. American forces try to stop them. There is no respawn but a spectator cam for everyone to join after their death.
 **Note** You are not allowed to destroy the radio truck anymore. You have to disable it with ACE Interact.
 
 There is a German explanation video here (English subtitles):  
