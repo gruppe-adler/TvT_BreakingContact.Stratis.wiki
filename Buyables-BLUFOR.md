@@ -1,6 +1,6 @@
 ![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_blufor.jpg)
 ***
-Money count is issues once at the beginning of the mission.
+Money count is issues once at the beginning of the mission.<br/>
 Money is 500 (default param) + (50cr * player count)
 ***
 ## MRZR4
