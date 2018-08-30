@@ -1,4 +1,4 @@
-![](https://imgur.com/DKkgb8P)
+![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_blufor.jpg)
 
 ## MRZR4
 Stock: **4**  
