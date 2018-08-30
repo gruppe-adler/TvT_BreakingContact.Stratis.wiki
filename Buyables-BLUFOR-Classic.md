@@ -1,7 +1,6 @@
 ![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_blufor.jpg)
 
 ## MRZR4
-Stock: **4**  
 Special: comes with one assault boat that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
 * GPS, 1
@@ -10,19 +9,16 @@ Inventory:
 * Diving Goggles, 4
 
 ## HMMWV Transport
-Stock: **8**  
 Special: none  
 Inventory:
 * GPS, 1
 
 ## HMMWV M2
-Stock: **4**  
 Special: none  
 Inventory:
 * GPS, 1
 
 ## M113 M240
-Price: **1300**  
 Stock: **2**  
 Special: none  
 Inventory:  
@@ -35,7 +31,6 @@ Inventory:
 * GPS, 1
 
 ## HMMWV Ammo
-Stock: **1**  
 Special: comes with four assault boats that can be unloaded from the vehicle (ACE-interaction)  
 Inventory:  
 * Smoke Grenade, 20
@@ -61,14 +56,12 @@ Inventory:
 * HuntIR Thermal Round, 4
 
 ## MH6M MELB
-Stock: **1**  
 Special: equipped with fast roping system, NO thermal  
 Inventory:
 * NVG Wide, 2
 * GPS, 1
 
 ## UH60M MEV reskinned
-Stock: **1**  
 Special: equipped with fast roping system, NO guns!  
 Inventory:
 * NVG Wide, 2
