@@ -1,5 +1,8 @@
 ![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_opfor.jpg)
-
+***
+Money count is issues once at the beginning of the mission.<br/>
+Money is 500 (default param) + (50cr * player count)
+***
 ## Ural Transport
 Special: none
 
