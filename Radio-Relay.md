@@ -1,6 +1,6 @@
 ![](https://github.com/gruppe-adler/TvT_BreakingContact.Stratis/blob/master/buyables_terminal.jpg)
 
-The radio relay is a small device attached to the back of the radio truck, which allows for
+The radio relay is a buyable small device attached to the back of the radio truck (default), which allows for
 
 * Sending the signal while driving (with 50% signal strength)
 * Detaching the unit and sending with reduced strength depending on distance to deployed radio truck
