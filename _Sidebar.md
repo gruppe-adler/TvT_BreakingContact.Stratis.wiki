@@ -5,8 +5,5 @@ Breaking Contact
 
 * [[Home]]
 * [[Objectives|Objectives]]
-* [[Buyables BLUFOR|Buyables-BLUFOR]]
-* [[Buyables OPFOR|Buyables-OPFOR]]
-* [[Start Vehicles|Start-Vehicles]]
 * [[Transmission|Transmission]]
 * [[Radio Relay|Radio-Relay]]
