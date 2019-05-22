@@ -1,3 +1,11 @@
+# Editing
+This mission is to be build with npm.
+1. Checkout mission
+2. `npm install` in mission dir
+3. do your changes
+4. execute `build.sh`
+5. find generated files in missions/tmp-build
+
 # Breaking Contact Rules
 Russian forces try to transmit a message with a Radio Truck. American forces try to stop them. There is no respawn but a spectator cam for everyone to join after their death.
 
