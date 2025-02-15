@@ -27,7 +27,3 @@ These addons are required to run the mission:
 * ACEX
 * [ACE](https://github.com/acemod/ACE3/releases)
 * [RHS: Escalation](http://www.rhsmods.org/)
-
-RDS Civ is optional:
-
-* [RDS Civ](http://www.armaholic.com/page.php?id=26188)
